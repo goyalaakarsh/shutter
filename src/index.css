@@ -8,6 +8,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./assets/GeistMono.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Unified Dark Neutral + Violet Accent (snap-studio) */
 @theme {
   --color-zinc-950: #0f100f;
@@ -27,6 +35,7 @@
   --color-emerald-300: #c4b5fd;
 
   --font-sans: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 :root {
