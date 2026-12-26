@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("./assets/InstrumentSans.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Unified Dark Neutral + Violet Accent (snap-studio) */
+@theme {
+  --color-zinc-950: #0f100f;
+  --color-zinc-900: #161816;
+  --color-zinc-800: #222622;
+  --color-zinc-700: #2d322d;
+  --color-zinc-600: #454d45;
+  --color-zinc-500: #6c746c;
+  --color-zinc-400: #9aa29a;
+  --color-zinc-300: #c3cac3;
+  --color-zinc-200: #dde2dd;
+  --color-zinc-100: #edf1ed;
+
+  --color-emerald-600: #7c3aed;
+  --color-emerald-500: #8b5cf6;
+  --color-emerald-400: #a78bfa;
+  --color-emerald-300: #c4b5fd;
+
+  --font-sans: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0f100f;
+  color: #edf1ed;
+  font-family: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f100f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272b27;
+  border-radius: 4px;
+}
