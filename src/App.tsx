@@ -953,6 +953,20 @@ export default function App() {
           {toast}
         </div>
       )}
+
+      <footer className="flex shrink-0 items-center justify-end border-t border-zinc-800/80 px-4 py-1 text-[10.5px] text-zinc-500">
+        <span>
+          Shutter v1.0.0 · Built by{" "}
+          <a
+            href="https://aakarshgoyal.in"
+            target="_blank"
+            rel="noreferrer"
+            className="text-zinc-300 underline decoration-zinc-600 underline-offset-2 hover:text-white"
+          >
+            Aakarsh Goyal
+          </a>
+        </span>
+      </footer>
     </div>
   );
 }
