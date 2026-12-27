@@ -959,9 +959,11 @@ export default function App() {
           Shutter v1.0.0 · Built by{" "}
           <a
             href="https://aakarshgoyal.in"
-            target="_blank"
-            rel="noreferrer"
-            className="text-zinc-300 underline decoration-zinc-600 underline-offset-2 hover:text-white"
+            onClick={(e) => {
+              e.preventDefault();
+              invoke("open_path", { path: "https://aakarshgoyal.in" }).catch(() => {});
+            }}
+            className="cursor-pointer text-zinc-300 underline decoration-zinc-600 underline-offset-2 hover:text-white"
           >
             Aakarsh Goyal
           </a>
