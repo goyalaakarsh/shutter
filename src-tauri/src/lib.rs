@@ -1,5 +1,6 @@
 mod capture;
 mod recorder;
+mod window_state;
 
 use capture::{CaptureResult, MonitorInfo, SavedItem, WindowInfo};
 use recorder::{silent_cmd, RecordStatus, RecorderState};
@@ -116,6 +117,10 @@ async fn record_stop(state: State<'_, RecorderState>) -> Result<String, String> 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        .setup(|app| {
+            window_state::init(app);
+            Ok(())
+        })
         .manage(RecorderState::new())
         .invoke_handler(tauri::generate_handler![
             list_monitors,
